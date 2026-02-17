@@ -1,0 +1,194 @@
+
+body{
+    background-color: #F5F5F5;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+ul li{
+    list-style-type: none;
+}
+header{
+    background-image:linear-gradient(rgba(0,0,0,0.5) , rgba(0 ,0,0,0.5)),url(../images/hero-bg.jpg);
+    background-position:center ;
+    background-size:cover;
+    background-repeat:no-repeat ;
+}
+
+
+.navbar .container ul li a:hover::before{
+  width: 100%;
+
+    transition: width 1s;
+
+}
+.navbar .container ul li a{
+  position: relative;
+}
+ .navbar ul li a::before{
+  content: "";
+  width: 0%;
+  height: 2px;
+  background-color:white;
+  position: absolute;
+  bottom: -5px;
+left:0;
+ }
+ body:has(#home:target) .home::before{
+  width: 100%;
+ }
+ body:has(#about:target) .about::before{
+  width: 100%;
+ }
+ body:has(#services:target) .services::before{
+  width: 100%;
+ }
+ body:has(#contact:target) .conect::before{
+  width: 100%;
+ }
+ body:has(#work:target) .work::before{
+  width: 100%;
+ }
+ body:has(#blog:target) .blog::before{
+  width: 100%;
+ }
+h3{
+    font-size: 3rem;
+    font-weight: 700;
+}
+.up{
+    position: fixed;
+    width: 1.875rem;
+    height: 1.875rem;
+    border-radius: 50%;
+    text-align: center;
+    right: 1.875rem;
+    bottom: .625rem;
+
+    background-color: #0078FF;
+}
+.about h5{
+    padding-bottom: .7rem;
+    position: relative;
+
+}
+.about h5::after{
+    content: "";
+    width: 6rem;
+    height:.2rem;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+}
+.title{
+    position: relative;
+    padding: .9375rem;
+}
+.title::after{
+    content: "";
+    width: 3rem;
+    height:.2rem;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: 0;
+    left: 48%;
+    margin-bottom: 1.25rem;
+
+
+}
+#contact h5{
+    position: relative;
+    padding: .9375rem; 
+    font-size: 2rem;
+}
+#contact h5::after{
+    content: "";
+    width: 6rem;
+    height:.2rem;
+    background-color: #0078FF;
+    position: absolute;
+  top: 80%;
+    left: 3%;
+    margin-bottom: 1.25rem;
+
+
+}
+.icon{
+   
+    width: 6.25rem;
+    height: 6.25rem;
+     border: 10px solid #0078FF;
+     transition: 1s;
+}
+.my-card:hover .inner .icon{
+    border-color: #CDE1F8;
+    background-color: #0078FF ;
+    color: white;
+}
+
+.states{
+    background-image:linear-gradient(rgba(53, 143,238, 0.8),rgba(53, 140, 230, 0.8) ) , url(../images/counters-bg.jpg);
+    background-position:center ;
+    background-size:cover;
+    background-repeat:no-repeat ;
+    background-attachment:fixed;
+}
+
+.states .item .my-icon{
+    width: 5.5rem;
+    height: 5.5rem;
+    border: 10px solid #CDE1F8;
+    border-radius: 50%;
+}
+.portfolio .card{
+    transition:ease-in-out 1s;
+    
+}
+
+.portfolio .card:hover img{
+    transform:scale(1.2);
+    
+}
+.portfolio .card img{
+    transition: 0.5s;
+}
+.slide .carousel-indicators [data-bs-target] {
+    width: 1rem;
+    height: 1rem;
+    background-color: white;
+    border-radius: 50%;
+}
+.slide{
+    background-image: linear-gradient(rgba(53, 143, 238, 0.8),rgba(53,140,238,0.8)), url(../images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+  
+}
+.w-3r{
+    width: 3rem;
+    
+}
+.card-category{
+    width: 4.375rem;
+    background-color: #0078FF;
+   text-align: center;
+    padding: .1875rem;
+    border-radius: .25rem;
+position: relative;
+bottom: 11%;
+
+}
+#contact{
+    background-image: linear-gradient(rgba(53,143,238,0.8),rgba(53,143,238,0.8)) , url(../images/overlay-bg.jpg);
+}
+#contact .my-card:hover{
+    border-color: #CDE1F8;
+    background-color: #0078FF ;
+    color: white;
+     
+}
+#contact .icon{
+width: 3rem;
+height: 3rem;
+ border: 3px solid #0078FF;
+ transition: 1s;}
